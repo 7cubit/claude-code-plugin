@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "tokylomail",
+  "description": "Official Claude Code plugin for tokylomail — the EU-resident transactional email platform.",
+  "owner": {
+    "name": "Tokylomail",
+    "email": "support@tokylomail.com"
+  },
+  "plugins": [
+    {
+      "name": "tokylomail",
+      "displayName": "Tokylomail",
+      "source": "./",
+      "description": "Email expertise for tokylomail, on by default: send, track, domains, deliverability, webhooks, inbound, and CLI.",
+      "homepage": "https://www.tokylomail.com",
+      "repository": "https://github.com/7cubit/claude-code-plugin",
+      "license": "MIT",
+      "category": "email",
+      "keywords": ["email", "transactional", "deliverability", "tokylomail"]
+    }
+  ]
+}
